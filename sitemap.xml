@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+    
+    <url>
+        <loc>https://alpineroadsaustria.com/</loc>
+        <lastmod>2025-11-20</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alpineroadsaustria.com/"/>
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=1920</image:loc>
+            <image:title>Austrian Alps panorama</image:title>
+            <image:caption>Scenic view of the Austrian Alps - Alpine Roads Austria homepage</image:caption>
+        </image:image>
+    </url>
+    
+    <url>
+        <loc>https://alpineroadsaustria.com/grossglockner.html</loc>
+        <lastmod>2025-11-20</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alpineroadsaustria.com/grossglockner.html"/>
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1516939884455-1445c8652f83?w=1200</image:loc>
+            <image:title>Grossglockner High Alpine Road</image:title>
+            <image:caption>Panoramic view of the Grossglockner High Alpine Road winding through Austrian Alps</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1200</image:loc>
+            <image:title>Austrian Alps at sunrise</image:title>
+            <image:caption>Early morning light on Alpine peaks along Grossglockner</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?w=1200</image:loc>
+            <image:title>Alpine road hairpin turns</image:title>
+            <image:caption>Engineering marvel of hairpin turns on mountain roads</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1476610182048-b716b8518aae?w=1200</image:loc>
+            <image:title>Autumn on alpine roads</image:title>
+            <image:caption>Autumn colors along the alpine route</image:caption>
+        </image:image>
+    </url>
+    
+    <url>
+        <loc>https://alpineroadsaustria.com/silvretta.html</loc>
+        <lastmod>2025-11-18</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alpineroadsaustria.com/silvretta.html"/>
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200</image:loc>
+            <image:title>Silvretta High Alpine Road</image:title>
+            <image:caption>Silvretta Alpine Road panorama with turquoise alpine lake</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200</image:loc>
+            <image:title>Morning fog over alpine lake</image:title>
+            <image:caption>Morning mist over the Vermunt reservoir</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=1200</image:loc>
+            <image:title>Alpine dam</image:title>
+            <image:caption>Dam infrastructure along the Silvretta route</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1454496522488-7a8e488e8606?w=1200</image:loc>
+            <image:title>Austrian Alps panorama</image:title>
+            <image:caption>Panoramic view of Austrian Alps from Silvretta</image:caption>
+        </image:image>
+    </url>
+    
+    <url>
+        <loc>https://alpineroadsaustria.com/gerlos.html</loc>
+        <lastmod>2025-11-15</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alpineroadsaustria.com/gerlos.html"/>
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200</image:loc>
+            <image:title>Gerlos Alpine Road</image:title>
+            <image:caption>Dramatic scenery along the Gerlos Alpine Road</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1475113548554-5a36f1f523d6?w=1200</image:loc>
+            <image:title>Krimmler Waterfalls</image:title>
+            <image:caption>The magnificent cascade of the Krimmler Waterfalls</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200</image:loc>
+            <image:title>Durlassboden reservoir</image:title>
+            <image:caption>Tranquil Durlassboden reservoir</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1490682143684-14369e18dce8?w=1200</image:loc>
+            <image:title>Alpine summer meadows</image:title>
+            <image:caption>Summer meadows along the Gerlos road</image:caption>
+        </image:image>
+    </url>
+    
+    <url>
+        <loc>https://alpineroadsaustria.com/about.html</loc>
+        <lastmod>2025-11-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alpineroadsaustria.com/about.html"/>
+        <image:image>
+            <image:loc>https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400</image:loc>
+            <image:title>Marcus Brenner</image:title>
+            <image:caption>Marcus Brenner - Alpine roads enthusiast and photographer</image:caption>
+        </image:image>
+    </url>
+    
+    <url>
+        <loc>https://alpineroadsaustria.com/contact.html</loc>
+        <lastmod>2025-11-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alpineroadsaustria.com/contact.html"/>
+    </url>
+    
+    <url>
+        <loc>https://alpineroadsaustria.com/privacy-policy.html</loc>
+        <lastmod>2025-10-15</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.3</priority>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alpineroadsaustria.com/privacy-policy.html"/>
+    </url>
+    
+</urlset>
